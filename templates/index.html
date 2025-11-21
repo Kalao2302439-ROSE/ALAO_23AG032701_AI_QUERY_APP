@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Claude Chat App</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        #chat-box { border: 1px solid #ccc; padding: 10px; height: 400px; overflow-y: scroll; }
+        .user { color: blue; }
+        .claude { color: green; }
+        input[type=text] { width: 80%; padding: 10px; }
+        input[type=submit] { padding: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Claude Chat App</h1>
+    <div id="chat-box">
+        {% for chat in chats %}
+            <p><strong class="user">You:</strong> {{ chat[1] }}</p>
+            <p><strong class="claude">Claude:</strong> {{ chat[2] }}</p>
+        {% endfor %}
+    </div>
+    <form method="POST">
+        <input type="text" name="message" placeholder="Type your message..." required />
+        <input type="submit" value="Send" />
+    </form>
+</body>
+</html>

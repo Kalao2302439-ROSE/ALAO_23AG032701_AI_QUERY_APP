@@ -1,0 +1,5 @@
+anthropic>=0.74.1
+Flask
+python-dotenv
+google-generativeai
+gunicorn
